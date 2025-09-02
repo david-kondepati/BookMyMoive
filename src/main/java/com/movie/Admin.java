@@ -20,13 +20,13 @@ public class Admin {
 	public void adminOps() {
 		Scanner sc = new Scanner(System.in);
 		int choice;
-		System.out.println("Enter the adminID");
-		String id = sc.nextLine();
-		System.out.println("Enter the password");
-		String pass = sc.nextLine();
-		
+				
 		boolean flag = true;
 		while(flag) {
+			System.out.println("Enter the adminID");
+			String id = sc.nextLine();
+			System.out.println("Enter the password");
+			String pass = sc.nextLine();
 			if(id.equals("admin")&&pass.equals("password")) {
 				System.out.println("---------------------\nWelcome Admin\n---------------------");
 				

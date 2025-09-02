@@ -20,9 +20,9 @@ public class TicketDAO implements TicketService{
 	public void bookTicket(String movieName, int quantity) {
 		ticket.setMovie(movieName);
 		ticket.setMembers(quantity);
-		tr.save(ticket);
+		Ticket t  = tr.save(ticket);
 		System.out.println("✅ Ticket Booked Successfully");
-		
+		System.out.println("Your ticket Id is : "+t.getId());
 		
 	}
 }
